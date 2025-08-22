@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+ 
+body {
+    height: 100vh;
+    display: flex;
+    align-items: center;                                       
+    justify-content: center;
+    background: #4070f4;
+}
+
+.container {
+    position: relative;
+    max-width: 340px;
+    width: 100%;
+    padding: 20px;
+    border-radius: 6px;
+    background-color: #fff;
+}
+
+.input-box {
+    position: relative;
+    height: 50px;
+    margin-bottom: 20px; 
+}
+
+.input-box input {
+    height: 100%;
+    width: 100%;
+    outline: none;
+    border: 2px solid #ccc;
+    border-radius: 6px;
+    padding: 0 35px 0 15px;
+    transition: all 0.2s linear;
+}
+
+.input-box input:focus,
+.input-box input:valid {
+    border-color: #4070f4;
+}
+
+.input-box label,
+.input-box i {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #999;
+    transition: all 0.2s linear;
+}
+
+.input-box label {
+    left: 15px;
+    pointer-events: none;
+    font-size: 16px;
+    font-weight: 400;
+    background-color: transparent;
+}
+
+.input-box input:focus ~ label,
+.input-box input:valid ~ label {
+    color: #4070f4;
+    top: -8px;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #fff;
+    padding: 0 5px;
+}
+
+.input-box i {
+    right: 15px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.input-box input:focus ~ i,
+.input-box input:valid ~ i {
+    color: #4070f4;
+}
